@@ -1,0 +1,17 @@
+{
+  "name": "uxd-motion-choreography-principles",
+  "displayName": "Purposeful UI Motion Timing, Easing, and Spatial Continuity (Thiết kế chuyển động UI có chủ đích với Timing, Easing và liên kết không gian)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-motion-choreography-principles",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Purposeful UI Motion Timing, Easing, and Spatial Continuity | Thiết kế chuyển động UI có chủ đích với Timing, Easing và liên kết không gian - Định nghĩa token chuyển động UI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-motion-choreography-principles (Thiết kế chuyển động UI có chủ đích với Timing, Easing và liên kết không gian) to my current task",
+    "Validate inputs and checklist for uxd-motion-choreography-principles"
+  ]
+}
